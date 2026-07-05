@@ -1,0 +1,16 @@
+.page-transition { animation: fadeUp .6s ease; }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+
+.jumping { animation: jumpy 0.7s ease infinite alternate; }
+@keyframes jumpy { from { transform: translateY(0); } to { transform: translateY(-6px); } }
+
+.sparkle::after { content: '✨'; margin-left: .3rem; animation: twinkle 1.2s ease-in-out infinite; }
+
+.shimmer { background-size: 200% auto; animation: shimmer 1.6s linear infinite; }
+@keyframes shimmer { to { background-position: 200% center; } }
+
+.pulse-ring { animation: pulseRing 1.2s infinite; }
+@keyframes pulseRing { 0% { box-shadow: 0 0 0 0 rgba(255,107,107,.35);} 100% { box-shadow: 0 0 0 16px rgba(255,107,107,0); } }
+
+.slide-in { animation: slideIn .5s ease; }
+@keyframes slideIn { from { transform: translateX(-18px); opacity: 0;} to { transform: translateX(0); opacity: 1; } }

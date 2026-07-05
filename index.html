@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Numbo Jumbo</title>
+    <meta name="description" content="A playful math learning adventure for children" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body data-page="home">
+    <div class="loading-screen">
+      <div class="loading-card">
+        <div class="loading-spinner"></div>
+        <h2>Loading Numbo Jumbo…</h2>
+        <p>Preparing bright adventures and happy math fun!</p>
+      </div>
+    </div>
+    <div class="custom-cursor"></div>
+    <nav class="navbar">
+      <div class="navbar-inner">
+        <a class="brand" href="index.html"><span class="brand-badge">🔢</span><span>Numbo Jumbo</span></a>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="learning.html">Learning</a>
+          <a href="games.html">Games</a>
+          <a href="parent-dashboard.html">Parent Dashboard</a>
+          <a href="profile.html">Profile</a>
+          <a href="leaderboard.html">Leaderboard</a>
+        </div>
+        <div class="nav-actions">
+          <button class="pill-btn btn-secondary" data-theme-toggle>🌙</button>
+          <button class="pill-btn btn-secondary" data-sound-toggle>🔊</button>
+          <button class="pill-btn btn-secondary" data-fullscreen>⛶</button>
+          <select data-language-select>
+            <option value="en">English</option>
+            <option value="hi">Hindi</option>
+          </select>
+        </div>
+      </div>
+    </nav>
+
+    <main class="page-transition">
+      <section class="hero container">
+        <div class="hero-grid">
+          <div>
+            <div class="eyebrow sparkle">✨ Math adventure for curious kids</div>
+            <h1>Learn Math Through Play</h1>
+            <p>Numbo Jumbo turns counting, shapes, and number fun into a colorful world of games, stars, and joyful discovery.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="games.html">Start Learning</a>
+              <a class="btn btn-accent" href="learning.html">Explore Lessons</a>
+            </div>
+            <div class="stats-grid" style="margin-top:1.2rem;">
+              <div class="stat-pill"><strong>10+</strong><span>Activities</span></div>
+              <div class="stat-pill"><strong>6</strong><span>Games</span></div>
+              <div class="stat-pill"><strong>100%</strong><span>Fun</span></div>
+              <div class="stat-pill"><strong>24/7</strong><span>Joy</span></div>
+            </div>
+          </div>
+          <div class="hero-card hero-visual">
+            <div class="orbit-bubble">🌈 Daily rewards ready</div>
+            <svg viewBox="0 0 500 420" class="hero-illustration" role="img" aria-label="Cartoon child with math symbols">
+              <rect x="35" y="40" width="430" height="340" rx="30" fill="#fff" />
+              <circle cx="250" cy="145" r="70" fill="#ffd166" />
+              <circle cx="230" cy="145" r="10" fill="#2f2950" />
+              <circle cx="270" cy="145" r="10" fill="#2f2950" />
+              <path d="M220 175 Q250 200 280 175" stroke="#ff6b6b" stroke-width="8" fill="none" stroke-linecap="round" />
+              <rect x="180" y="220" width="135" height="100" rx="24" fill="#4ecdc4" />
+              <rect x="198" y="240" width="40" height="40" rx="8" fill="#ffffff" />
+              <rect x="255" y="240" width="40" height="40" rx="8" fill="#ffffff" />
+              <circle cx="140" cy="125" r="18" fill="#7b61ff" />
+              <circle cx="360" cy="110" r="20" fill="#ff8fb1" />
+              <path d="M120 315 L180 260 L220 315" fill="#ff6b6b" />
+              <path d="M320 315 L278 260 L238 315" fill="#4ecdc4" />
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container">
+        <div class="section-header">
+          <h2 class="section-title">Why kids love Numbo Jumbo</h2>
+          <a href="about.html" class="btn btn-secondary">Learn More</a>
+        </div>
+        <div class="grid grid-3">
+          <article class="card">
+            <div class="card-icon">🎯</div>
+            <h3>Playful Learning</h3>
+            <p>Bright visuals and encouraging feedback make each lesson feel like an adventure.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">⭐</div>
+            <h3>Rewarding Progress</h3>
+            <p>Collect stars, coins, badges, and unlock new avatars as you grow.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🎵</div>
+            <h3>Sound & Motion</h3>
+            <p>Friendly audio cues and animated celebrations keep every success exciting.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="games" class="section container">
+        <div class="section-header">
+          <h2 class="section-title">Games Preview</h2>
+          <a href="games.html" class="btn btn-accent">Play Now</a>
+        </div>
+        <div class="lesson-grid">
+          <article class="lesson-card">
+            <h3>Number Adventure</h3>
+            <p>Choose the correct number and climb the levels.</p>
+            <div class="lesson-actions"><a class="btn btn-primary" href="games.html">Play</a></div>
+          </article>
+          <article class="lesson-card">
+            <h3>Memory Match</h3>
+            <p>Flip cards and match numbers with quantities.</p>
+            <div class="lesson-actions"><a class="btn btn-primary" href="games.html">Play</a></div>
+          </article>
+          <article class="lesson-card">
+            <h3>Math Balloon Pop</h3>
+            <p>Pop the correct balloon to earn bonus combos.</p>
+            <div class="lesson-actions"><a class="btn btn-primary" href="games.html">Play</a></div>
+          </article>
+          <article class="lesson-card">
+            <h3>Shape Hunter</h3>
+            <p>Spot circles, triangles, stars, and more.</p>
+            <div class="lesson-actions"><a class="btn btn-primary" href="games.html">Play</a></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container">
+        <div class="section-header">
+          <h2 class="section-title">Loved by families</h2>
+        </div>
+        <div class="grid grid-3">
+          <div class="card"><p>“My daughter asks to play every morning. The animations are magical!”</p><strong>— Maya, parent</strong></div>
+          <div class="card"><p>“It feels like a friendly game and a learning lesson at the same time.”</p><strong>— Sam, dad</strong></div>
+          <div class="card"><p>“Bright, simple, and wonderfully encouraging for little learners.”</p><strong>— Priya, teacher</strong></div>
+        </div>
+      </section>
+
+      <section class="section container">
+        <div class="card">
+          <h3>Parent Corner</h3>
+          <p>Track progress in the dashboard, celebrate daily wins, and print certificates when your child finishes lessons.</p>
+          <div class="hero-actions">
+            <a class="btn btn-secondary" href="parent-dashboard.html">View Dashboard</a>
+            <a class="btn btn-accent" href="certificate.html">Print Certificate</a>
+          </div>
+          <p class="sparkle" data-math-fact></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer container">
+      <div class="footer-inner">
+        <div>
+          <h3>Numbo Jumbo</h3>
+          <p>Bright math adventures for growing minds.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <p><a href="about.html">About</a> · <a href="learning.html">Learning</a> · <a href="games.html">Games</a></p>
+        </div>
+        <div class="socials">
+          <a href="#">📘</a><a href="#">📷</a><a href="#">🎵</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/storage.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/sound.js"></script>
+  </body>
+</html>

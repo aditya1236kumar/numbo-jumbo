@@ -1,0 +1,18 @@
+@media (max-width: 980px) {
+  .hero-grid, .grid-2, .grid-3, .lesson-grid, .stats-grid { grid-template-columns: 1fr; }
+  .navbar-inner { flex-wrap: wrap; }
+  .nav-links { width: 100%; justify-content: center; }
+}
+
+@media (max-width: 720px) {
+  .container { width: min(100% - 1rem, 1200px); }
+  .hero { padding-top: 2rem; }
+  .hero-actions, .nav-actions { width: 100%; }
+  .hero-actions .btn, .nav-actions .pill-btn { flex: 1; text-align: center; }
+  .form-grid, .choice-grid, .memory-board { grid-template-columns: 1fr; }
+  .table { display: block; overflow-x: auto; }
+}
+
+@media (orientation: landscape) and (max-height: 540px) {
+  .loading-card { transform: scale(.9); }
+}

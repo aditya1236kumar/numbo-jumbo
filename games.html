@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Games - Numbo Jumbo</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body data-page="games">
+    <div class="loading-screen"><div class="loading-card"><div class="loading-spinner"></div><h2>Loading...</h2></div></div>
+    <div class="custom-cursor"></div>
+    <nav class="navbar">
+      <div class="navbar-inner">
+        <a class="brand" href="index.html"><span class="brand-badge">🔢</span><span>Numbo Jumbo</span></a>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="learning.html">Learning</a>
+          <a href="games.html">Games</a>
+          <a href="parent-dashboard.html">Parent Dashboard</a>
+          <a href="profile.html">Profile</a>
+          <a href="leaderboard.html">Leaderboard</a>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container page-transition section">
+      <div class="section-header">
+        <h1 class="section-title">Game Zone</h1>
+        <a class="btn btn-accent" href="leaderboard.html">View Leaderboard</a>
+      </div>
+
+      <section class="game-shell" data-game="adventure">
+        <h3>1. Number Adventure</h3>
+        <div class="game-stats">
+          <span class="badge">⭐ Stars <span data-stars>0</span></span>
+          <span class="badge">🏆 Score <span data-score>0</span></span>
+          <span class="badge">🌈 Level <span data-level>1</span></span>
+        </div>
+        <p data-question>Pick the number 3</p>
+        <div class="choice-grid">
+          <button class="choice-btn"></button>
+          <button class="choice-btn"></button>
+          <button class="choice-btn"></button>
+          <button class="choice-btn"></button>
+        </div>
+        <div class="feedback"></div>
+      </section>
+
+      <section class="game-shell" data-game="addition">
+        <h3>2. Addition Safari</h3>
+        <div class="game-stats">
+          <span class="badge">❤️ Lives <span data-lives>3</span></span>
+          <span class="badge">🏆 Score <span data-score>0</span></span>
+          <span class="badge">🌈 Level <span data-level>1</span></span>
+        </div>
+        <p data-question>1 + 1 = ?</p>
+        <div class="choice-grid">
+          <button class="answer-card"></button>
+          <button class="answer-card"></button>
+          <button class="answer-card"></button>
+          <button class="answer-card"></button>
+        </div>
+        <div class="game-shell" data-drop-zone style="margin-top:1rem; padding: .8rem;"></div>
+        <div class="feedback"></div>
+      </section>
+
+      <section class="game-shell" data-game="subtraction">
+        <h3>3. Subtraction Space</h3>
+        <div class="game-stats">
+          <span class="badge">⭐ Stars <span data-stars>0</span></span>
+          <span class="badge">🏆 Score <span data-score>0</span></span>
+          <span class="badge">🌈 Level <span data-level>1</span></span>
+        </div>
+        <p data-question>5 - 2 = ?</p>
+        <div class="choice-grid">
+          <button class="choice-btn"></button>
+          <button class="choice-btn"></button>
+          <button class="choice-btn"></button>
+          <button class="choice-btn"></button>
+        </div>
+        <div class="feedback"></div>
+      </section>
+
+      <section class="game-shell" data-game="shapes">
+        <h3>4. Shape Hunter</h3>
+        <div class="game-stats">
+          <span class="badge">🏆 Score <span data-score>0</span></span>
+        </div>
+        <p>Find this shape:</p>
+        <div class="card" data-shape-display style="font-size:2rem; text-align:center;">Circle</div>
+        <div class="choice-grid" style="margin-top:1rem;">
+          <button class="choice-btn"></button>
+          <button class="choice-btn"></button>
+          <button class="choice-btn"></button>
+          <button class="choice-btn"></button>
+        </div>
+        <div class="feedback"></div>
+      </section>
+
+      <section class="game-shell" data-game="memory">
+        <h3>5. Memory Match</h3>
+        <div class="game-stats">
+          <span class="badge">🔁 Moves <span data-moves>0</span></span>
+          <span class="badge">⏱️ Time <span data-timer>0</span></span>
+          <span class="badge">⭐ Stars <span data-stars>0</span></span>
+        </div>
+        <div class="memory-board">
+          <button class="memory-card"></button>
+          <button class="memory-card"></button>
+          <button class="memory-card"></button>
+          <button class="memory-card"></button>
+          <button class="memory-card"></button>
+          <button class="memory-card"></button>
+          <button class="memory-card"></button>
+          <button class="memory-card"></button>
+        </div>
+      </section>
+
+      <section class="game-shell" data-game="balloons">
+        <h3>6. Math Balloon Pop</h3>
+        <div class="game-stats">
+          <span class="badge">🏆 Score <span data-score>0</span></span>
+          <span class="badge">🎉 Combo <span data-combo>0</span></span>
+          <span class="badge">🌈 Level <span data-level>1</span></span>
+        </div>
+        <p data-question>3 + 2 = ?</p>
+        <div class="balloon-area"></div>
+        <div class="feedback"></div>
+      </section>
+    </main>
+
+    <script src="js/storage.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/sound.js"></script>
+    <script src="js/games/adventure.js"></script>
+    <script src="js/games/addition.js"></script>
+    <script src="js/games/subtraction.js"></script>
+    <script src="js/games/shapes.js"></script>
+    <script src="js/games/memory.js"></script>
+    <script src="js/games/balloons.js"></script>
+  </body>
+</html>

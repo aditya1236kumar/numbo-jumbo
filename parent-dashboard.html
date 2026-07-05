@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Parent Dashboard - Numbo Jumbo</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body data-page="dashboard">
+    <div class="loading-screen"><div class="loading-card"><div class="loading-spinner"></div><h2>Loading...</h2></div></div>
+    <div class="custom-cursor"></div>
+    <nav class="navbar">
+      <div class="navbar-inner">
+        <a class="brand" href="index.html"><span class="brand-badge">🔢</span><span>Numbo Jumbo</span></a>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="learning.html">Learning</a>
+          <a href="games.html">Games</a>
+          <a href="parent-dashboard.html">Parent Dashboard</a>
+          <a href="profile.html">Profile</a>
+          <a href="leaderboard.html">Leaderboard</a>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container page-transition section">
+      <div class="section-header">
+        <h1 class="section-title">Parent Dashboard</h1>
+        <div class="hero-actions">
+          <a class="btn btn-secondary" href="profile.html">Edit Profile</a>
+          <a class="btn btn-accent" href="certificate.html">Print Certificate</a>
+        </div>
+      </div>
+      <div class="dashboard-grid">
+        <div class="card">
+          <h3>Child Snapshot</h3>
+          <p><strong>Name:</strong> <span data-profile-name></span></p>
+          <p><strong>Avatar:</strong> <span data-profile-avatar></span></p>
+          <p><strong>Animal:</strong> <span data-profile-animal></span></p>
+          <p><strong>Daily Reward:</strong> <span data-daily-reward></span></p>
+        </div>
+        <div class="card">
+          <h3>Weekly Progress</h3>
+          <div class="bar-chart">
+            <div class="bar" style="height:40%"><span>Mon</span></div>
+            <div class="bar" style="height:62%"><span>Tue</span></div>
+            <div class="bar" style="height:57%"><span>Wed</span></div>
+            <div class="bar" style="height:80%"><span>Thu</span></div>
+            <div class="bar" style="height:90%"><span>Fri</span></div>
+            <div class="bar" style="height:100%"><span>Sat</span></div>
+            <div class="bar" style="height:70%"><span>Sun</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="stats-grid" style="margin-top:1rem;">
+        <div class="stat-pill"><strong data-games-played>0</strong><span>Games Played</span></div>
+        <div class="stat-pill"><strong data-time-spent>0</strong><span>Time Spent</span></div>
+        <div class="stat-pill"><strong data-highest-score>0</strong><span>Highest Score</span></div>
+        <div class="stat-pill"><strong data-lessons-completed>0</strong><span>Lessons Completed</span></div>
+      </div>
+      <div class="grid grid-2" style="margin-top:1rem;">
+        <div class="card">
+          <h3>Rewards</h3>
+          <p>Stars earned: <strong data-stars-earned>0</strong></p>
+          <p>Achievements unlocked: <strong data-achievements>0</strong></p>
+          <ul class="timeline-list" data-achievement-list></ul>
+        </div>
+        <div class="card">
+          <h3>Next Goals</h3>
+          <ul class="timeline-list">
+            <li>Finish 3 more lessons</li>
+            <li>Win 2 more badges</li>
+            <li>Unlock a new avatar</li>
+          </ul>
+        </div>
+      </div>
+    </main>
+
+    <script src="js/storage.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/dashboard.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/sound.js"></script>
+  </body>
+</html>

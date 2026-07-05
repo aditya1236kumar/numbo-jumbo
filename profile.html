@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile - Numbo Jumbo</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body data-page="profile">
+    <div class="loading-screen"><div class="loading-card"><div class="loading-spinner"></div><h2>Loading...</h2></div></div>
+    <div class="custom-cursor"></div>
+    <nav class="navbar">
+      <div class="navbar-inner">
+        <a class="brand" href="index.html"><span class="brand-badge">🔢</span><span>Numbo Jumbo</span></a>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="learning.html">Learning</a>
+          <a href="games.html">Games</a>
+          <a href="parent-dashboard.html">Parent Dashboard</a>
+          <a href="profile.html">Profile</a>
+          <a href="leaderboard.html">Leaderboard</a>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container page-transition section">
+      <div class="profile-card">
+        <h1 class="section-title">Child Profile</h1>
+        <form id="profile-form">
+          <div class="form-grid">
+            <label>
+              Child Name
+              <input name="name" placeholder="Enter name" />
+            </label>
+            <label>
+              Favorite Animal
+              <select name="animal">
+                <option>Panda</option>
+                <option>Rabbit</option>
+                <option>Lion</option>
+                <option>Fox</option>
+              </select>
+            </label>
+          </div>
+          <div style="margin-top:1rem;">
+            <h3>Choose Avatar</h3>
+            <button type="button" class="avatar-option" data-avatar="🐼">🐼 Panda</button>
+            <button type="button" class="avatar-option" data-avatar="🐰">🐰 Rabbit</button>
+            <button type="button" class="avatar-option" data-avatar="🦁">🦁 Lion</button>
+            <button type="button" class="avatar-option" data-avatar="🦊">🦊 Fox</button>
+          </div>
+          <div class="hero-actions" style="margin-top:1.2rem;">
+            <button class="btn btn-primary" type="submit">Save Profile</button>
+            <a class="btn btn-secondary" href="parent-dashboard.html">View Dashboard</a>
+          </div>
+        </form>
+      </div>
+    </main>
+
+    <script src="js/storage.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/profile.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/sound.js"></script>
+  </body>
+</html>
